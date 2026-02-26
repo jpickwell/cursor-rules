@@ -1,0 +1,8 @@
+---
+alwaysApply: true
+---
+
+File naming conventions:
+- Vue components: PascalCase (e.g. `ScanApp.vue`, `ConfirmationDialog.vue`)
+- TypeScript/JavaScript files: kebab-case (e.g. `api-provider.ts`, `error-handler.ts`)
+- Barrel/index files: `index.ts`
